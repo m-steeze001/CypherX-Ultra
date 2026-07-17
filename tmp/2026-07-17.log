@@ -1,0 +1,672 @@
+[08:52 EAT] Starting...
+[08:52 EAT] Checking for updates on startup...
+[08:52 EAT] Update installed successfully. Continuing startup with new code...
+[08:52 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.17.0
+[08:52 EAT] Exited with code: 1
+[08:52 EAT] Starting...
+[08:52 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.17.0
+[08:52 EAT] Exited with code: 1
+[08:52 EAT] Starting...
+[08:53 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.17.0
+[08:53 EAT] Exited with code: 1
+[08:53 EAT] Starting...
+[08:53 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.17.0
+[08:53 EAT] Exited with code: 1
+[08:53 EAT] Starting...
+[08:53 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.17.0
+[08:53 EAT] Exited with code: 1
+[08:53 EAT] Starting...
+[08:53 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.17.0
+[08:53 EAT] Exited with code: 1
+[08:53 EAT] Starting...
+[08:54 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.17.0
+[08:54 EAT] Exited with code: 1
+[08:54 EAT] Starting...
+[08:54 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.17.0
+[08:54 EAT] Exited with code: 1
+[08:54 EAT] Starting...
+[08:54 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+[08:54 EAT] 
+Node.js v24.17.0
+[08:54 EAT] Exited with code: 1
+[08:54 EAT] Starting...
+[08:54 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.17.0
+[08:54 EAT] Exited with code: 1
+[08:55 EAT] Starting...
+[08:56 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.17.0
+[08:56 EAT] Exited with code: 1
+[08:56 EAT] Starting...
+[08:56 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.17.0
+[08:56 EAT] Exited with code: 1
+[08:57 EAT] Starting...
+[08:57 EAT] node:internal/modules/esm/resolve:1008
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'long' imported from /data/data/com.termux/files/home/CypherX-Ultra/node_modules/@whiskeysockets/baileys/lib/Socket/messages-recv.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:859:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:691:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:740:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:590:27)
+    at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJobSync.link (node:internal/modules/esm/module_job:489:17) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.17.0
+[08:57 EAT] Exited with code: 1
+[08:57 EAT] Starting...
+[09:04 EAT] Starting...
+[09:04 EAT] Checking for updates on startup...
+[09:04 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:04 EAT] Exited with code: 1
+[09:04 EAT] Starting...
+[09:04 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[09:04 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:04 EAT] Exited with code: 1
+[09:05 EAT] Starting...
+[09:05 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[09:05 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:05 EAT] Exited with code: 1
+[09:05 EAT] Starting...
+[09:05 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:05 EAT] Exited with code: 1
+[09:05 EAT] Starting...
+[09:06 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:06 EAT] Exited with code: 1
+[09:06 EAT] Starting...
+[09:06 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:06 EAT] Exited with code: 1
+[09:06 EAT] Starting...
+[09:06 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:06 EAT] Exited with code: 1
+[09:06 EAT] Starting...
+[09:06 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:06 EAT] Exited with code: 1
+[09:06 EAT] Starting...
+[09:07 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[09:07 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:07 EAT] Exited with code: 1
+[09:07 EAT] Starting...
+[09:09 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:09 EAT] Exited with code: 1
+[09:09 EAT] Starting...
+[09:09 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[09:09 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:09 EAT] Exited with code: 1
+[09:09 EAT] Starting...
+[09:12 EAT] Starting...
+[09:12 EAT] Checking for updates on startup...
+[09:12 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:12 EAT] Exited with code: 1
+[09:13 EAT] Starting...
+[09:13 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:13 EAT] Exited with code: 1
+[09:13 EAT] Starting...
+[09:13 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[09:13 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:13 EAT] Exited with code: 1
+[09:13 EAT] Starting...
+[09:14 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:14 EAT] Exited with code: 1
+[09:14 EAT] Starting...
+[09:14 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:14 EAT] Exited with code: 1
+[09:14 EAT] Starting...
+[09:14 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[09:14 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:14 EAT] Exited with code: 1
+[09:14 EAT] Starting...
+[09:14 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:14 EAT] Exited with code: 1
+[09:14 EAT] Starting...
+[09:15 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:15 EAT] Exited with code: 1
+[09:15 EAT] Starting...
+[09:15 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:15 EAT] Exited with code: 1
+[09:15 EAT] Starting...
+[09:16 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:16 EAT] Exited with code: 1
+[09:16 EAT] Starting...
+[09:16 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:16 EAT] Exited with code: 1
+[09:16 EAT] Starting...
+[09:16 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[09:16 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:16 EAT] Exited with code: 1
+[09:16 EAT] Starting...
+[09:16 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:16 EAT] Exited with code: 1
+[09:17 EAT] Starting...
+[09:17 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:17 EAT] Exited with code: 1
+[09:17 EAT] Starting...
+[09:17 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:17 EAT] Exited with code: 1
+[09:17 EAT] Starting...
+[09:17 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:17 EAT] Exited with code: 1
+[09:17 EAT] Starting...
+[09:17 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:17 EAT] Exited with code: 1
+[09:18 EAT] Starting...
+[09:18 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[09:18 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:18 EAT] Exited with code: 1
+[09:18 EAT] Starting...
+[09:18 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[09:18 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:18 EAT] Exited with code: 1
+[09:18 EAT] Starting...
+[09:18 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:18 EAT] Exited with code: 1
+[09:18 EAT] Starting...
+[09:18 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[09:18 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:18 EAT] Exited with code: 1
+[09:19 EAT] Starting...
+[09:19 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:19 EAT] Exited with code: 1
+[09:19 EAT] Starting...
+[09:19 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[09:19 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:19 EAT] Exited with code: 1
+[09:19 EAT] Starting...
+[09:36 EAT] Starting...
+[09:36 EAT] Checking for updates on startup...
+[09:37 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:37 EAT] Exited with code: 1
+[09:37 EAT] Starting...
+[09:37 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:37 EAT] Exited with code: 1
+[09:37 EAT] Starting...
+[09:38 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:38 EAT] Exited with code: 1
+[09:38 EAT] Starting...
+[09:39 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[09:39 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:39 EAT] Exited with code: 1
+[09:39 EAT] Starting...
+[09:40 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[09:40 EAT] Exited with code: 1
+[09:40 EAT] Starting...
