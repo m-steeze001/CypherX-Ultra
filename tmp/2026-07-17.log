@@ -670,3 +670,39 @@ Unsupported platform/architecture: android-arm
 Node.js v24.17.0
 [09:40 EAT] Exited with code: 1
 [09:40 EAT] Starting...
+[19:58 EAT] Starting...
+[19:58 EAT] Checking for updates on startup...
+[19:58 EAT] Update failed: Version check failed: getaddrinfo ENOTFOUND api.github.com
+[19:58 EAT] Please update manually and restart the bot
+[19:59 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[19:59 EAT] Exited with code: 1
+[19:59 EAT] Starting...
+[20:00 EAT] Starting...
+[20:00 EAT] Checking for updates on startup...
+[20:01 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[20:01 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[20:01 EAT] Exited with code: 1
+[20:01 EAT] Starting...
+[20:02 EAT] 
+/data/data/com.termux/files/home/CypherX-Ultra/node_modules/@ffmpeg-installer/ffmpeg/index.js:13
+    throw 'Unsupported platform/architecture: ' + platform;
+    ^
+[20:02 EAT] Unsupported platform/architecture: android-arm
+(Use `node --trace-uncaught ...` to show where the exception was thrown)
+
+Node.js v24.17.0
+[20:02 EAT] Exited with code: 1
+[20:02 EAT] Starting...
